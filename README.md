@@ -20,11 +20,9 @@
 
 ---
 
-* 代码问题或者讨论+vx 15653218567
 
 * 我的其他论文也都是这一套代码配置，均可复现！
 
-* 个人主页：https://junkangliu0.github.io/
 ## Overview
 
 Federated learning usually relies on element-wise local optimizers such as SGD or AdamW. These optimizers treat matrix-shaped parameters as flattened vectors and may amplify ill-conditioned directions during multi-step local training, especially when client data are heterogeneous.
